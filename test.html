@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ventures Ventures - Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        color: #202020;
+        background-color: #ffffff;
+        overflow-x: hidden;
+      }
+
+      .logo-marquee-container {
+        display: flex;
+        animation: scroll 40s linear infinite;
+      }
+
+      @keyframes scroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header
+      class="bg-white sticky top-0 z-50 w-full transition-shadow duration-300 shadow-md"
+    >
+      <div
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <div class="font-black text-xl tracking-widest">VENTURES</div>
+        <nav class="hidden md:flex items-center space-x-8">
+          <a
+            href="#"
+            class="text-gray-800 hover:text-purple-600 transition-colors"
+            >Why Ventures</a
+          >
+          <a
+            href="#"
+            class="text-gray-800 hover:text-purple-600 transition-colors"
+            >Portfolio</a
+          >
+          <a
+            href="#"
+            class="text-gray-800 hover:text-purple-600 transition-colors"
+            >Team</a
+          >
+          <a
+            href="#"
+            class="text-gray-800 hover:text-purple-600 transition-colors"
+            >Content Hub</a
+          >
+        </nav>
+        <button class="md:hidden">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16m-7 6h7"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      class="relative text-center py-16 md:py-24 overflow-hidden bg-gray-50"
+    >
+      <div class="relative z-10 container mx-auto px-6">
+        <h1
+          class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-4"
+        >
+          Ventures<br />
+          by Design.
+        </h1>
+        <p class="text-base md:text-lg text-gray-600 mb-8 max-w-md mx-auto">
+          Turning Product-Market Fit<br />
+          from Improbable to Inevitable
+        </p>
+        <button
+          class="bg-white text-gray-800 font-medium py-2 px-6 rounded-full border border-gray-300 hover:border-gray-500 transition-all duration-300 inline-flex items-center group text-sm"
+        >
+          Meet our Founders
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-4 w-4 ml-2 group-hover:translate-x-1 transition-transform"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M17 8l4 4m0 0l-4 4m4-4H3"
+            />
+          </svg>
+        </button>
+
+        <!-- Mountain Illustration -->
+        <div class="mt-12 relative">
+          <svg viewBox="0 0 400 200" class="w-full max-w-md mx-auto">
+            <!-- Background mountains -->
+            <polygon
+              points="0,200 80,60 160,120 240,40 320,100 400,80 400,200"
+              fill="#E5E7EB"
+              opacity="0.6"
+            />
+            <polygon
+              points="0,200 60,80 140,140 220,60 300,120 380,100 400,200"
+              fill="#D1D5DB"
+              opacity="0.7"
+            />
+
+            <!-- Main mountains with gradients -->
+            <defs>
+              <linearGradient
+                id="mountain1"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#3B82F6" />
+                <stop offset="100%" stop-color="#1E40AF" />
+              </linearGradient>
+              <linearGradient
+                id="mountain2"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#EC4899" />
+                <stop offset="100%" stop-color="#BE185D" />
+              </linearGradient>
+              <linearGradient
+                id="mountain3"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#8B5CF6" />
+                <stop offset="100%" stop-color="#5B21B6" />
+              </linearGradient>
+            </defs>
+
+            <polygon points="0,200 100,100 200,200" fill="url(#mountain1)" />
+            <polygon points="120,200 220,80 320,200" fill="url(#mountain2)" />
+            <polygon points="240,200 340,120 400,200" fill="url(#mountain3)" />
+
+            <!-- Service labels -->
+            <circle cx="80" cy="140" r="3" fill="white" />
+            <circle cx="180" cy="120" r="3" fill="white" />
+            <circle cx="280" cy="160" r="3" fill="white" />
+
+            <text x="90" y="145" font-size="8" fill="#374151" font-weight="500">
+              Talent
+            </text>
+            <text
+              x="190"
+              y="125"
+              font-size="8"
+              fill="#374151"
+              font-weight="500"
+            >
+              Customer Discovery
+            </text>
+            <text
+              x="290"
+              y="165"
+              font-size="8"
+              fill="#374151"
+              font-weight="500"
+            >
+              Insight
+            </text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo Banner -->
+    <section class="py-12 bg-white">
+      <div class="w-full inline-flex flex-nowrap overflow-hidden">
+        <div class="logo-marquee-container">
+          <div class="flex-shrink-0 mx-8 flex items-center space-x-8">
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >MuleSoft</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >VIZCOM</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Insight</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Relyance AI</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Talent</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Vivun</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Customer Discovery</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Orum</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Chalk</span
+            >
+          </div>
+          <div
+            class="flex-shrink-0 mx-8 flex items-center space-x-8"
+            aria-hidden="true"
+          >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >MuleSoft</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >VIZCOM</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Insight</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Relyance AI</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Talent</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Vivun</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Customer Discovery</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Orum</span
+            >
+            <span
+              class="bg-gray-200 text-gray-700 text-sm font-medium px-3 py-1 rounded-full"
+              >Chalk</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Invest In Section -->
+    <section class="text-center py-16 md:py-24">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-semibold text-gray-800">
+          We invest in Pre-Seed and Seed stage Founders.
+        </h2>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="bg-white py-16 md:py-20">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <p
+            class="text-xs font-semibold tracking-widest text-gray-500 uppercase mb-2"
+          >
+            VENTURES SUCCESS METRICS
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Stat 1 -->
+          <div class="bg-gray-900 text-white p-6 rounded-lg text-center">
+            <p class="text-3xl md:text-4xl font-bold mb-1">1,379</p>
+            <p class="text-xs text-gray-400 uppercase tracking-wide">
+              CUSTOMERS INTRO'D
+            </p>
+          </div>
+
+          <!-- Stat 2 -->
+          <div class="bg-gray-900 text-white p-6 rounded-lg text-center">
+            <p class="text-3xl md:text-4xl font-bold mb-1">589</p>
+            <p class="text-xs text-gray-400 uppercase tracking-wide">
+              EARLY HIRES MADE
+            </p>
+          </div>
+
+          <!-- Stat 3 -->
+          <div class="bg-gray-100 text-gray-900 p-6 rounded-lg text-center">
+            <p class="text-3xl md:text-4xl font-bold mb-1">76%</p>
+            <p class="text-xs text-gray-600 uppercase tracking-wide">
+              RAISE THE NEXT FINANCING
+            </p>
+          </div>
+
+          <!-- Stat 4 -->
+          <div class="bg-gray-100 text-gray-900 p-6 rounded-lg text-center">
+            <p class="text-3xl md:text-4xl font-bold mb-1">$7.4B</p>
+            <p class="text-xs text-gray-600 uppercase tracking-wide">
+              FUNDING RAISED BY PORTFOLIO COMPANIES
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section
+      class="bg-gradient-to-r from-purple-600 to-blue-600 py-16 md:py-20"
+    >
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">
+          Ready to embark on your journey with Ventures?
+        </h2>
+        <button
+          class="bg-white text-purple-600 font-semibold py-3 px-8 rounded-full hover:bg-gray-100 transition-all duration-300"
+        >
+          Get Started
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-12">
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-4 gap-8">
+          <div>
+            <div class="font-black text-xl tracking-widest mb-4">VENTURES</div>
+            <p class="text-gray-600 text-sm">
+              Turning Product-Market Fit from Improbable to Inevitable
+            </p>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-gray-900 mb-3">Company</h4>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li><a href="#" class="hover:text-gray-900">About</a></li>
+              <li><a href="#" class="hover:text-gray-900">Team</a></li>
+              <li><a href="#" class="hover:text-gray-900">Careers</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-gray-900 mb-3">Resources</h4>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li><a href="#" class="hover:text-gray-900">Portfolio</a></li>
+              <li><a href="#" class="hover:text-gray-900">Content Hub</a></li>
+              <li><a href="#" class="hover:text-gray-900">Blog</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-gray-900 mb-3">Connect</h4>
+            <ul class="space-y-2 text-sm text-gray-600">
+              <li><a href="#" class="hover:text-gray-900">Twitter</a></li>
+              <li><a href="#" class="hover:text-gray-900">LinkedIn</a></li>
+              <li><a href="#" class="hover:text-gray-900">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-200 mt-8 pt-8 text-center">
+          <p class="text-gray-500 text-sm">
+            © 2024 Ventures Ventures. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
